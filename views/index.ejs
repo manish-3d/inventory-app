@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>
+  <%= title %>
+</h1>
+
+<a href="/categories/create">
+  Create Category
+</a>
+
+<ul>
+
+<% categories.forEach(category => { %>
+
+<li>
+
+  <a href="/categories/<%= category.id %>">
+
+    <%= category.name %>
+
+  </a>
+
+  -
+  <%= category.description %>
+
+</li>
+
+<% }) %>
+
+</ul>
+
+</body>
+</html>

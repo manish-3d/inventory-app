@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>
+  <%= category.name %>
+</h1>
+
+<p>
+  <%= category.description %>
+</p>
+
+<hr>
+
+<h2>
+  Items
+</h2>
+
+<ul>
+
+<% items.forEach(item => { %>
+
+<li>
+
+  <%= item.name %>
+
+  -
+  ₹<%= item.price %>
+
+</li>
+
+<% }) %>
+
+</ul>
+
+<a href="/">
+  Back
+</a>
+
+</body>
+</html>
